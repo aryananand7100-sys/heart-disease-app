@@ -160,10 +160,9 @@ st.subheader("👥 Team")
 st.markdown("""
 | Member | Role | Pages Presented |
 |--------|------|-----------------|
-| Member 1 | Data & Business Case | Introduction, Visualization |
-| Member 2 | Modelling | Prediction page |
-| Member 3 | Explainability | AI Explainability page |
-| Member 4 | Ops & Tuning | Hyperparameter Tuning, Conclusion |
+| Aryan | Machine Learning & Deployment | Prediction, Explainability, Hyperparameter Tuning |
+| Miraya | Research & Presentation | Introduction, Visualization, Conclusion |
+
 """)
 
 st.markdown("---")
